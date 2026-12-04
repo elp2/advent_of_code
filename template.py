@@ -58,7 +58,8 @@ if __name__ == "__main__":
     for sample_expected, sample_source in SAMPLES:
         sample_solved = solve(sample_source)
         assert sample_solved == sample_expected, "Sample Result %s != %s expected" % (sample_solved, sample_expected)
-    print("\n*** SAMPLE PASSED ***\n")
+        print("* SAMPLE PASS *")
+    print("\n*** ALL SAMPLES PASSED ***\n")
 
     solved = solve(REAL)
     print("SOLUTION: ", solved)
