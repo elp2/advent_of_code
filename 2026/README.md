@@ -1,6 +1,12 @@
 # Advent of Code Solutions 2026
 It's wild how fast things have moved since 2025... I know that we could just point any AI at this URL and come back to solutions... but what's the point of that! Let's get some good-olde artesianal AoC solutions!
 
+## Day 5
+Way easier.
+
+## Day 4
+For some reason, it took me a long time. Forgot that "product" was the way to get repeatings.
+
 ## Day 3
 So tricky making the last example on part 2 a bigger grid than the last example of part 1! wasted a lot of time with an ultimately correct solution!
 
